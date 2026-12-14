@@ -1,0 +1,134 @@
+[
+  {
+    "id": "baseline",
+    "name": "Baseline",
+    "config": {
+      "durationSec": 600,
+      "idealCycleSec": 2,
+      "actualCycleSec": 2,
+      "rejectProbability": 0.05,
+      "binCapacity": 5,
+      "clearingTimeSec": 20,
+      "seed": 42
+    },
+    "counters": {
+      "total": 270,
+      "accepted": 255,
+      "rejected": 15,
+      "bin": 0,
+      "refeedQueued": 15
+    },
+    "downtimeSec": 60,
+    "eventCount": 556,
+    "kpis": {
+      "operatingTimeSec": 540,
+      "availability": 0.9,
+      "performance": 1,
+      "quality": 0.9444444444444444,
+      "oee": 0.85,
+      "rejectRate": 0.05555555555555555,
+      "throughputPerHour": 1530,
+      "hasData": true,
+      "warnings": []
+    }
+  },
+  {
+    "id": "high-rejection",
+    "name": "High rejection",
+    "config": {
+      "durationSec": 600,
+      "idealCycleSec": 2,
+      "actualCycleSec": 2,
+      "rejectProbability": 0.2,
+      "binCapacity": 5,
+      "clearingTimeSec": 20,
+      "seed": 42
+    },
+    "counters": {
+      "total": 211,
+      "accepted": 166,
+      "rejected": 45,
+      "bin": 5,
+      "refeedQueued": 40
+    },
+    "downtimeSec": 178,
+    "eventCount": 465,
+    "kpis": {
+      "operatingTimeSec": 422,
+      "availability": 0.7033333333333334,
+      "performance": 1,
+      "quality": 0.7867298578199052,
+      "oee": 0.5533333333333333,
+      "rejectRate": 0.2132701421800948,
+      "throughputPerHour": 996,
+      "hasData": true,
+      "warnings": []
+    }
+  },
+  {
+    "id": "improved-handling",
+    "name": "Improved handling",
+    "config": {
+      "durationSec": 600,
+      "idealCycleSec": 2,
+      "actualCycleSec": 2,
+      "rejectProbability": 0.2,
+      "binCapacity": 10,
+      "clearingTimeSec": 10,
+      "seed": 42
+    },
+    "counters": {
+      "total": 275,
+      "accepted": 216,
+      "rejected": 59,
+      "bin": 9,
+      "refeedQueued": 50
+    },
+    "downtimeSec": 50,
+    "eventCount": 576,
+    "kpis": {
+      "operatingTimeSec": 550,
+      "availability": 0.9166666666666666,
+      "performance": 1,
+      "quality": 0.7854545454545454,
+      "oee": 0.72,
+      "rejectRate": 0.21454545454545454,
+      "throughputPerHour": 1296,
+      "hasData": true,
+      "warnings": []
+    }
+  },
+  {
+    "id": "stress-demo",
+    "name": "Stress demo",
+    "config": {
+      "durationSec": 60,
+      "idealCycleSec": 2,
+      "actualCycleSec": 2,
+      "rejectProbability": 1,
+      "binCapacity": 3,
+      "clearingTimeSec": 8,
+      "seed": 42
+    },
+    "counters": {
+      "total": 14,
+      "accepted": 0,
+      "rejected": 14,
+      "bin": 2,
+      "refeedQueued": 12
+    },
+    "downtimeSec": 32,
+    "eventCount": 49,
+    "kpis": {
+      "operatingTimeSec": 28,
+      "availability": 0.4666666666666667,
+      "performance": 1,
+      "quality": 0,
+      "oee": 0,
+      "rejectRate": 1,
+      "throughputPerHour": 0,
+      "hasData": true,
+      "warnings": []
+    }
+  }
+]

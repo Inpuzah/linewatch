@@ -1,0 +1,744 @@
+{
+  "generatedBy": "npm test (src/tests/evidence.test.ts)",
+  "fixture": "2s cycle, capacity 2, 4s clearing, outcomes R A R A R R A, duration 23s",
+  "passed": 25,
+  "total": 25,
+  "finalCounters": {
+    "total": 7,
+    "accepted": 3,
+    "rejected": 4,
+    "bin": 0,
+    "refeedQueued": 4
+  },
+  "downtimeSec": 8,
+  "records": [
+    {
+      "record": 1,
+      "expected": {
+        "type": "ARRIVAL",
+        "timeSec": 2,
+        "quantity": 1,
+        "productId": 1,
+        "counters": {
+          "total": 1,
+          "accepted": 0,
+          "rejected": 0,
+          "bin": 0,
+          "refeedQueued": 0
+        }
+      },
+      "actual": {
+        "type": "ARRIVAL",
+        "timeSec": 2,
+        "quantity": 1,
+        "productId": 1,
+        "counters": {
+          "total": 1,
+          "accepted": 0,
+          "rejected": 0,
+          "bin": 0,
+          "refeedQueued": 0
+        }
+      },
+      "pass": true
+    },
+    {
+      "record": 2,
+      "expected": {
+        "type": "REJECTED",
+        "timeSec": 2,
+        "quantity": 1,
+        "productId": 1,
+        "counters": {
+          "total": 1,
+          "accepted": 0,
+          "rejected": 1,
+          "bin": 1,
+          "refeedQueued": 0
+        }
+      },
+      "actual": {
+        "type": "REJECTED",
+        "timeSec": 2,
+        "quantity": 1,
+        "productId": 1,
+        "counters": {
+          "total": 1,
+          "accepted": 0,
+          "rejected": 1,
+          "bin": 1,
+          "refeedQueued": 0
+        }
+      },
+      "pass": true
+    },
+    {
+      "record": 3,
+      "expected": {
+        "type": "ARRIVAL",
+        "timeSec": 4,
+        "quantity": 1,
+        "productId": 2,
+        "counters": {
+          "total": 2,
+          "accepted": 0,
+          "rejected": 1,
+          "bin": 1,
+          "refeedQueued": 0
+        }
+      },
+      "actual": {
+        "type": "ARRIVAL",
+        "timeSec": 4,
+        "quantity": 1,
+        "productId": 2,
+        "counters": {
+          "total": 2,
+          "accepted": 0,
+          "rejected": 1,
+          "bin": 1,
+          "refeedQueued": 0
+        }
+      },
+      "pass": true
+    },
+    {
+      "record": 4,
+      "expected": {
+        "type": "ACCEPTED",
+        "timeSec": 4,
+        "quantity": 1,
+        "productId": 2,
+        "counters": {
+          "total": 2,
+          "accepted": 1,
+          "rejected": 1,
+          "bin": 1,
+          "refeedQueued": 0
+        }
+      },
+      "actual": {
+        "type": "ACCEPTED",
+        "timeSec": 4,
+        "quantity": 1,
+        "productId": 2,
+        "counters": {
+          "total": 2,
+          "accepted": 1,
+          "rejected": 1,
+          "bin": 1,
+          "refeedQueued": 0
+        }
+      },
+      "pass": true
+    },
+    {
+      "record": 5,
+      "expected": {
+        "type": "ARRIVAL",
+        "timeSec": 6,
+        "quantity": 1,
+        "productId": 3,
+        "counters": {
+          "total": 3,
+          "accepted": 1,
+          "rejected": 1,
+          "bin": 1,
+          "refeedQueued": 0
+        }
+      },
+      "actual": {
+        "type": "ARRIVAL",
+        "timeSec": 6,
+        "quantity": 1,
+        "productId": 3,
+        "counters": {
+          "total": 3,
+          "accepted": 1,
+          "rejected": 1,
+          "bin": 1,
+          "refeedQueued": 0
+        }
+      },
+      "pass": true
+    },
+    {
+      "record": 6,
+      "expected": {
+        "type": "REJECTED",
+        "timeSec": 6,
+        "quantity": 1,
+        "productId": 3,
+        "counters": {
+          "total": 3,
+          "accepted": 1,
+          "rejected": 2,
+          "bin": 2,
+          "refeedQueued": 0
+        }
+      },
+      "actual": {
+        "type": "REJECTED",
+        "timeSec": 6,
+        "quantity": 1,
+        "productId": 3,
+        "counters": {
+          "total": 3,
+          "accepted": 1,
+          "rejected": 2,
+          "bin": 2,
+          "refeedQueued": 0
+        }
+      },
+      "pass": true
+    },
+    {
+      "record": 7,
+      "expected": {
+        "type": "BIN_FULL",
+        "timeSec": 6,
+        "quantity": 2,
+        "counters": {
+          "total": 3,
+          "accepted": 1,
+          "rejected": 2,
+          "bin": 2,
+          "refeedQueued": 0
+        }
+      },
+      "actual": {
+        "type": "BIN_FULL",
+        "timeSec": 6,
+        "quantity": 2,
+        "counters": {
+          "total": 3,
+          "accepted": 1,
+          "rejected": 2,
+          "bin": 2,
+          "refeedQueued": 0
+        }
+      },
+      "pass": true
+    },
+    {
+      "record": 8,
+      "expected": {
+        "type": "DOWNTIME_START",
+        "timeSec": 6,
+        "quantity": 0,
+        "counters": {
+          "total": 3,
+          "accepted": 1,
+          "rejected": 2,
+          "bin": 2,
+          "refeedQueued": 0
+        }
+      },
+      "actual": {
+        "type": "DOWNTIME_START",
+        "timeSec": 6,
+        "quantity": 0,
+        "counters": {
+          "total": 3,
+          "accepted": 1,
+          "rejected": 2,
+          "bin": 2,
+          "refeedQueued": 0
+        }
+      },
+      "pass": true
+    },
+    {
+      "record": 9,
+      "expected": {
+        "type": "BIN_CLEARED",
+        "timeSec": 10,
+        "quantity": 2,
+        "counters": {
+          "total": 3,
+          "accepted": 1,
+          "rejected": 2,
+          "bin": 0,
+          "refeedQueued": 0
+        }
+      },
+      "actual": {
+        "type": "BIN_CLEARED",
+        "timeSec": 10,
+        "quantity": 2,
+        "counters": {
+          "total": 3,
+          "accepted": 1,
+          "rejected": 2,
+          "bin": 0,
+          "refeedQueued": 0
+        }
+      },
+      "pass": true
+    },
+    {
+      "record": 10,
+      "expected": {
+        "type": "REFEED_QUEUED",
+        "timeSec": 10,
+        "quantity": 2,
+        "counters": {
+          "total": 3,
+          "accepted": 1,
+          "rejected": 2,
+          "bin": 0,
+          "refeedQueued": 2
+        }
+      },
+      "actual": {
+        "type": "REFEED_QUEUED",
+        "timeSec": 10,
+        "quantity": 2,
+        "counters": {
+          "total": 3,
+          "accepted": 1,
+          "rejected": 2,
+          "bin": 0,
+          "refeedQueued": 2
+        }
+      },
+      "pass": true
+    },
+    {
+      "record": 11,
+      "expected": {
+        "type": "DOWNTIME_END",
+        "timeSec": 10,
+        "quantity": 0,
+        "counters": {
+          "total": 3,
+          "accepted": 1,
+          "rejected": 2,
+          "bin": 0,
+          "refeedQueued": 2
+        }
+      },
+      "actual": {
+        "type": "DOWNTIME_END",
+        "timeSec": 10,
+        "quantity": 0,
+        "counters": {
+          "total": 3,
+          "accepted": 1,
+          "rejected": 2,
+          "bin": 0,
+          "refeedQueued": 2
+        }
+      },
+      "pass": true
+    },
+    {
+      "record": 12,
+      "expected": {
+        "type": "ARRIVAL",
+        "timeSec": 12,
+        "quantity": 1,
+        "productId": 4,
+        "counters": {
+          "total": 4,
+          "accepted": 1,
+          "rejected": 2,
+          "bin": 0,
+          "refeedQueued": 2
+        }
+      },
+      "actual": {
+        "type": "ARRIVAL",
+        "timeSec": 12,
+        "quantity": 1,
+        "productId": 4,
+        "counters": {
+          "total": 4,
+          "accepted": 1,
+          "rejected": 2,
+          "bin": 0,
+          "refeedQueued": 2
+        }
+      },
+      "pass": true
+    },
+    {
+      "record": 13,
+      "expected": {
+        "type": "ACCEPTED",
+        "timeSec": 12,
+        "quantity": 1,
+        "productId": 4,
+        "counters": {
+          "total": 4,
+          "accepted": 2,
+          "rejected": 2,
+          "bin": 0,
+          "refeedQueued": 2
+        }
+      },
+      "actual": {
+        "type": "ACCEPTED",
+        "timeSec": 12,
+        "quantity": 1,
+        "productId": 4,
+        "counters": {
+          "total": 4,
+          "accepted": 2,
+          "rejected": 2,
+          "bin": 0,
+          "refeedQueued": 2
+        }
+      },
+      "pass": true
+    },
+    {
+      "record": 14,
+      "expected": {
+        "type": "ARRIVAL",
+        "timeSec": 14,
+        "quantity": 1,
+        "productId": 5,
+        "counters": {
+          "total": 5,
+          "accepted": 2,
+          "rejected": 2,
+          "bin": 0,
+          "refeedQueued": 2
+        }
+      },
+      "actual": {
+        "type": "ARRIVAL",
+        "timeSec": 14,
+        "quantity": 1,
+        "productId": 5,
+        "counters": {
+          "total": 5,
+          "accepted": 2,
+          "rejected": 2,
+          "bin": 0,
+          "refeedQueued": 2
+        }
+      },
+      "pass": true
+    },
+    {
+      "record": 15,
+      "expected": {
+        "type": "REJECTED",
+        "timeSec": 14,
+        "quantity": 1,
+        "productId": 5,
+        "counters": {
+          "total": 5,
+          "accepted": 2,
+          "rejected": 3,
+          "bin": 1,
+          "refeedQueued": 2
+        }
+      },
+      "actual": {
+        "type": "REJECTED",
+        "timeSec": 14,
+        "quantity": 1,
+        "productId": 5,
+        "counters": {
+          "total": 5,
+          "accepted": 2,
+          "rejected": 3,
+          "bin": 1,
+          "refeedQueued": 2
+        }
+      },
+      "pass": true
+    },
+    {
+      "record": 16,
+      "expected": {
+        "type": "ARRIVAL",
+        "timeSec": 16,
+        "quantity": 1,
+        "productId": 6,
+        "counters": {
+          "total": 6,
+          "accepted": 2,
+          "rejected": 3,
+          "bin": 1,
+          "refeedQueued": 2
+        }
+      },
+      "actual": {
+        "type": "ARRIVAL",
+        "timeSec": 16,
+        "quantity": 1,
+        "productId": 6,
+        "counters": {
+          "total": 6,
+          "accepted": 2,
+          "rejected": 3,
+          "bin": 1,
+          "refeedQueued": 2
+        }
+      },
+      "pass": true
+    },
+    {
+      "record": 17,
+      "expected": {
+        "type": "REJECTED",
+        "timeSec": 16,
+        "quantity": 1,
+        "productId": 6,
+        "counters": {
+          "total": 6,
+          "accepted": 2,
+          "rejected": 4,
+          "bin": 2,
+          "refeedQueued": 2
+        }
+      },
+      "actual": {
+        "type": "REJECTED",
+        "timeSec": 16,
+        "quantity": 1,
+        "productId": 6,
+        "counters": {
+          "total": 6,
+          "accepted": 2,
+          "rejected": 4,
+          "bin": 2,
+          "refeedQueued": 2
+        }
+      },
+      "pass": true
+    },
+    {
+      "record": 18,
+      "expected": {
+        "type": "BIN_FULL",
+        "timeSec": 16,
+        "quantity": 2,
+        "counters": {
+          "total": 6,
+          "accepted": 2,
+          "rejected": 4,
+          "bin": 2,
+          "refeedQueued": 2
+        }
+      },
+      "actual": {
+        "type": "BIN_FULL",
+        "timeSec": 16,
+        "quantity": 2,
+        "counters": {
+          "total": 6,
+          "accepted": 2,
+          "rejected": 4,
+          "bin": 2,
+          "refeedQueued": 2
+        }
+      },
+      "pass": true
+    },
+    {
+      "record": 19,
+      "expected": {
+        "type": "DOWNTIME_START",
+        "timeSec": 16,
+        "quantity": 0,
+        "counters": {
+          "total": 6,
+          "accepted": 2,
+          "rejected": 4,
+          "bin": 2,
+          "refeedQueued": 2
+        }
+      },
+      "actual": {
+        "type": "DOWNTIME_START",
+        "timeSec": 16,
+        "quantity": 0,
+        "counters": {
+          "total": 6,
+          "accepted": 2,
+          "rejected": 4,
+          "bin": 2,
+          "refeedQueued": 2
+        }
+      },
+      "pass": true
+    },
+    {
+      "record": 20,
+      "expected": {
+        "type": "BIN_CLEARED",
+        "timeSec": 20,
+        "quantity": 2,
+        "counters": {
+          "total": 6,
+          "accepted": 2,
+          "rejected": 4,
+          "bin": 0,
+          "refeedQueued": 2
+        }
+      },
+      "actual": {
+        "type": "BIN_CLEARED",
+        "timeSec": 20,
+        "quantity": 2,
+        "counters": {
+          "total": 6,
+          "accepted": 2,
+          "rejected": 4,
+          "bin": 0,
+          "refeedQueued": 2
+        }
+      },
+      "pass": true
+    },
+    {
+      "record": 21,
+      "expected": {
+        "type": "REFEED_QUEUED",
+        "timeSec": 20,
+        "quantity": 2,
+        "counters": {
+          "total": 6,
+          "accepted": 2,
+          "rejected": 4,
+          "bin": 0,
+          "refeedQueued": 4
+        }
+      },
+      "actual": {
+        "type": "REFEED_QUEUED",
+        "timeSec": 20,
+        "quantity": 2,
+        "counters": {
+          "total": 6,
+          "accepted": 2,
+          "rejected": 4,
+          "bin": 0,
+          "refeedQueued": 4
+        }
+      },
+      "pass": true
+    },
+    {
+      "record": 22,
+      "expected": {
+        "type": "DOWNTIME_END",
+        "timeSec": 20,
+        "quantity": 0,
+        "counters": {
+          "total": 6,
+          "accepted": 2,
+          "rejected": 4,
+          "bin": 0,
+          "refeedQueued": 4
+        }
+      },
+      "actual": {
+        "type": "DOWNTIME_END",
+        "timeSec": 20,
+        "quantity": 0,
+        "counters": {
+          "total": 6,
+          "accepted": 2,
+          "rejected": 4,
+          "bin": 0,
+          "refeedQueued": 4
+        }
+      },
+      "pass": true
+    },
+    {
+      "record": 23,
+      "expected": {
+        "type": "ARRIVAL",
+        "timeSec": 22,
+        "quantity": 1,
+        "productId": 7,
+        "counters": {
+          "total": 7,
+          "accepted": 2,
+          "rejected": 4,
+          "bin": 0,
+          "refeedQueued": 4
+        }
+      },
+      "actual": {
+        "type": "ARRIVAL",
+        "timeSec": 22,
+        "quantity": 1,
+        "productId": 7,
+        "counters": {
+          "total": 7,
+          "accepted": 2,
+          "rejected": 4,
+          "bin": 0,
+          "refeedQueued": 4
+        }
+      },
+      "pass": true
+    },
+    {
+      "record": 24,
+      "expected": {
+        "type": "ACCEPTED",
+        "timeSec": 22,
+        "quantity": 1,
+        "productId": 7,
+        "counters": {
+          "total": 7,
+          "accepted": 3,
+          "rejected": 4,
+          "bin": 0,
+          "refeedQueued": 4
+        }
+      },
+      "actual": {
+        "type": "ACCEPTED",
+        "timeSec": 22,
+        "quantity": 1,
+        "productId": 7,
+        "counters": {
+          "total": 7,
+          "accepted": 3,
+          "rejected": 4,
+          "bin": 0,
+          "refeedQueued": 4
+        }
+      },
+      "pass": true
+    },
+    {
+      "record": 25,
+      "expected": {
+        "type": "RUN_COMPLETE",
+        "timeSec": 23,
+        "quantity": 0,
+        "counters": {
+          "total": 7,
+          "accepted": 3,
+          "rejected": 4,
+          "bin": 0,
+          "refeedQueued": 4
+        }
+      },
+      "actual": {
+        "type": "RUN_COMPLETE",
+        "timeSec": 23,
+        "quantity": 0,
+        "counters": {
+          "total": 7,
+          "accepted": 3,
+          "rejected": 4,
+          "bin": 0,
+          "refeedQueued": 4
+        }
+      },
+      "pass": true
+    }
+  ]
+}

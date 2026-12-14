@@ -1,0 +1,6 @@
+scenario,durationSec,idealCycleSec,actualCycleSec,rejectProbability,binCapacity,clearingTimeSec,seed,total,accepted,rejected,refeedQueued,downtimeSec,availabilityPct,performancePct,qualityPct,oeePct,rejectRatePct,throughputPerHour
+Baseline,600,2,2,0.05,5,20,42,270,255,15,15,60,90.00,100.00,94.44,85.00,5.56,1530.00
+High rejection,600,2,2,0.2,5,20,42,211,166,45,40,178,70.33,100.00,78.67,55.33,21.33,996.00
+Improved handling,600,2,2,0.2,10,10,42,275,216,59,50,50,91.67,100.00,78.55,72.00,21.45,1296.00
+Capacity only,600,2,2,0.2,10,20,42,250,195,55,50,100,83.33,100.00,78.00,65.00,22.00,1170.00
+Clearing only,600,2,2,0.2,5,10,42,247,192,55,50,106,82.33,100.00,77.73,64.00,22.27,1152.00

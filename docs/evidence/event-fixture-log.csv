@@ -1,0 +1,26 @@
+id,timeSec,type,quantity,productId,message,total,accepted,rejected,bin,refeedQueued
+1,2,ARRIVAL,1,1,Product #1 reached inspection.,1,0,0,0,0
+2,2,REJECTED,1,1,Product #1 failed inspection → reject bin.,1,0,1,1,0
+3,4,ARRIVAL,1,2,Product #2 reached inspection.,2,0,1,1,0
+4,4,ACCEPTED,1,2,Product #2 passed inspection.,2,1,1,1,0
+5,6,ARRIVAL,1,3,Product #3 reached inspection.,3,1,1,1,0
+6,6,REJECTED,1,3,Product #3 failed inspection → reject bin.,3,1,2,2,0
+7,6,BIN_FULL,2,,Reject bin full (2/2).,3,1,2,2,0
+8,6,DOWNTIME_START,0,,Conveyor stopped; simulated manual clearing takes 4s.,3,1,2,2,0
+9,10,BIN_CLEARED,2,,Reject bin cleared (2 units removed).,3,1,2,0,0
+10,10,REFEED_QUEUED,2,,2 cleared units queued for refeed (tracked only - not re-processed in MVP).,3,1,2,0,2
+11,10,DOWNTIME_END,0,,Conveyor resumed after 4s of downtime.,3,1,2,0,2
+12,12,ARRIVAL,1,4,Product #4 reached inspection.,4,1,2,0,2
+13,12,ACCEPTED,1,4,Product #4 passed inspection.,4,2,2,0,2
+14,14,ARRIVAL,1,5,Product #5 reached inspection.,5,2,2,0,2
+15,14,REJECTED,1,5,Product #5 failed inspection → reject bin.,5,2,3,1,2
+16,16,ARRIVAL,1,6,Product #6 reached inspection.,6,2,3,1,2
+17,16,REJECTED,1,6,Product #6 failed inspection → reject bin.,6,2,4,2,2
+18,16,BIN_FULL,2,,Reject bin full (2/2).,6,2,4,2,2
+19,16,DOWNTIME_START,0,,Conveyor stopped; simulated manual clearing takes 4s.,6,2,4,2,2
+20,20,BIN_CLEARED,2,,Reject bin cleared (2 units removed).,6,2,4,0,2
+21,20,REFEED_QUEUED,2,,2 cleared units queued for refeed (tracked only - not re-processed in MVP).,6,2,4,0,4
+22,20,DOWNTIME_END,0,,Conveyor resumed after 4s of downtime.,6,2,4,0,4
+23,22,ARRIVAL,1,7,Product #7 reached inspection.,7,2,4,0,4
+24,22,ACCEPTED,1,7,Product #7 passed inspection.,7,3,4,0,4
+25,23,RUN_COMPLETE,0,,Planned run of 23s complete.,7,3,4,0,4

@@ -1,0 +1,297 @@
+{
+  "generatedBy": "npm test (src/tests/evidence.test.ts)",
+  "passed": 10,
+  "total": 10,
+  "results": [
+    {
+      "case": "Perfect",
+      "inputs": {
+        "plannedTimeSec": 600,
+        "downtimeSec": 0,
+        "idealCycleSec": 2,
+        "total": 300,
+        "rejected": 0
+      },
+      "expected": {
+        "operatingTimeSec": 600,
+        "accepted": 300,
+        "availabilityPct": 100,
+        "performancePct": 100,
+        "qualityPct": 100,
+        "oeePct": 100,
+        "rejectRatePct": 0
+      },
+      "actual": {
+        "operatingTimeSec": 600,
+        "accepted": 300,
+        "availabilityPct": 100,
+        "performancePct": 100,
+        "qualityPct": 100,
+        "oeePct": 100,
+        "rejectRatePct": 0
+      },
+      "pass": true
+    },
+    {
+      "case": "Rejects only",
+      "inputs": {
+        "plannedTimeSec": 600,
+        "downtimeSec": 0,
+        "idealCycleSec": 2,
+        "total": 300,
+        "rejected": 30
+      },
+      "expected": {
+        "operatingTimeSec": 600,
+        "accepted": 270,
+        "availabilityPct": 100,
+        "performancePct": 100,
+        "qualityPct": 90,
+        "oeePct": 90,
+        "rejectRatePct": 10
+      },
+      "actual": {
+        "operatingTimeSec": 600,
+        "accepted": 270,
+        "availabilityPct": 100,
+        "performancePct": 100,
+        "qualityPct": 90,
+        "oeePct": 90,
+        "rejectRatePct": 10
+      },
+      "pass": true
+    },
+    {
+      "case": "Downtime only",
+      "inputs": {
+        "plannedTimeSec": 600,
+        "downtimeSec": 120,
+        "idealCycleSec": 2,
+        "total": 240,
+        "rejected": 0
+      },
+      "expected": {
+        "operatingTimeSec": 480,
+        "accepted": 240,
+        "availabilityPct": 80,
+        "performancePct": 100,
+        "qualityPct": 100,
+        "oeePct": 80,
+        "rejectRatePct": 0
+      },
+      "actual": {
+        "operatingTimeSec": 480,
+        "accepted": 240,
+        "availabilityPct": 80,
+        "performancePct": 100,
+        "qualityPct": 100,
+        "oeePct": 80,
+        "rejectRatePct": 0
+      },
+      "pass": true
+    },
+    {
+      "case": "Slow cycle",
+      "inputs": {
+        "plannedTimeSec": 600,
+        "downtimeSec": 0,
+        "idealCycleSec": 2,
+        "total": 240,
+        "rejected": 0
+      },
+      "expected": {
+        "operatingTimeSec": 600,
+        "accepted": 240,
+        "availabilityPct": 100,
+        "performancePct": 80,
+        "qualityPct": 100,
+        "oeePct": 80,
+        "rejectRatePct": 0
+      },
+      "actual": {
+        "operatingTimeSec": 600,
+        "accepted": 240,
+        "availabilityPct": 100,
+        "performancePct": 80,
+        "qualityPct": 100,
+        "oeePct": 80,
+        "rejectRatePct": 0
+      },
+      "pass": true
+    },
+    {
+      "case": "Combined",
+      "inputs": {
+        "plannedTimeSec": 600,
+        "downtimeSec": 120,
+        "idealCycleSec": 2,
+        "total": 192,
+        "rejected": 24
+      },
+      "expected": {
+        "operatingTimeSec": 480,
+        "accepted": 168,
+        "availabilityPct": 80,
+        "performancePct": 80,
+        "qualityPct": 87.5,
+        "oeePct": 56,
+        "rejectRatePct": 12.5
+      },
+      "actual": {
+        "operatingTimeSec": 480,
+        "accepted": 168,
+        "availabilityPct": 80,
+        "performancePct": 80,
+        "qualityPct": 87.5,
+        "oeePct": 56,
+        "rejectRatePct": 12.5
+      },
+      "pass": true
+    },
+    {
+      "case": "All rejects",
+      "inputs": {
+        "plannedTimeSec": 600,
+        "downtimeSec": 0,
+        "idealCycleSec": 2,
+        "total": 300,
+        "rejected": 300
+      },
+      "expected": {
+        "operatingTimeSec": 600,
+        "accepted": 0,
+        "availabilityPct": 100,
+        "performancePct": 100,
+        "qualityPct": 0,
+        "oeePct": 0,
+        "rejectRatePct": 100
+      },
+      "actual": {
+        "operatingTimeSec": 600,
+        "accepted": 0,
+        "availabilityPct": 100,
+        "performancePct": 100,
+        "qualityPct": 0,
+        "oeePct": 0,
+        "rejectRatePct": 100
+      },
+      "pass": true
+    },
+    {
+      "case": "Full downtime",
+      "inputs": {
+        "plannedTimeSec": 600,
+        "downtimeSec": 600,
+        "idealCycleSec": 2,
+        "total": 0,
+        "rejected": 0
+      },
+      "expected": {
+        "operatingTimeSec": 0,
+        "accepted": 0,
+        "availabilityPct": 0,
+        "performancePct": 0,
+        "qualityPct": 0,
+        "oeePct": 0,
+        "rejectRatePct": 0
+      },
+      "actual": {
+        "operatingTimeSec": 0,
+        "accepted": 0,
+        "availabilityPct": 0,
+        "performancePct": 0,
+        "qualityPct": 0,
+        "oeePct": 0,
+        "rejectRatePct": 0
+      },
+      "pass": true
+    },
+    {
+      "case": "No production",
+      "inputs": {
+        "plannedTimeSec": 600,
+        "downtimeSec": 0,
+        "idealCycleSec": 2,
+        "total": 0,
+        "rejected": 0
+      },
+      "expected": {
+        "operatingTimeSec": 600,
+        "accepted": 0,
+        "availabilityPct": 100,
+        "performancePct": 0,
+        "qualityPct": 0,
+        "oeePct": 0,
+        "rejectRatePct": 0
+      },
+      "actual": {
+        "operatingTimeSec": 600,
+        "accepted": 0,
+        "availabilityPct": 100,
+        "performancePct": 0,
+        "qualityPct": 0,
+        "oeePct": 0,
+        "rejectRatePct": 0
+      },
+      "pass": true
+    },
+    {
+      "case": "Small sample",
+      "inputs": {
+        "plannedTimeSec": 60,
+        "downtimeSec": 0,
+        "idealCycleSec": 3,
+        "total": 10,
+        "rejected": 1
+      },
+      "expected": {
+        "operatingTimeSec": 60,
+        "accepted": 9,
+        "availabilityPct": 100,
+        "performancePct": 50,
+        "qualityPct": 90,
+        "oeePct": 45,
+        "rejectRatePct": 10
+      },
+      "actual": {
+        "operatingTimeSec": 60,
+        "accepted": 9,
+        "availabilityPct": 100,
+        "performancePct": 50,
+        "qualityPct": 90,
+        "oeePct": 45,
+        "rejectRatePct": 10
+      },
+      "pass": true
+    },
+    {
+      "case": "Rounding",
+      "inputs": {
+        "plannedTimeSec": 60,
+        "downtimeSec": 12,
+        "idealCycleSec": 2,
+        "total": 21,
+        "rejected": 2
+      },
+      "expected": {
+        "operatingTimeSec": 48,
+        "accepted": 19,
+        "availabilityPct": 80,
+        "performancePct": 87.5,
+        "qualityPct": 90.48,
+        "oeePct": 63.33,
+        "rejectRatePct": 9.52
+      },
+      "actual": {
+        "operatingTimeSec": 48,
+        "accepted": 19,
+        "availabilityPct": 80,
+        "performancePct": 87.5,
+        "qualityPct": 90.48,
+        "oeePct": 63.33,
+        "rejectRatePct": 9.52
+      },
+      "pass": true
+    }
+  ]
+}
