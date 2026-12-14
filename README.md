@@ -3,12 +3,23 @@
 **Simulated manufacturing reject-tracking and process-performance dashboard.**
 Developed by Shane L. as a TECH 4800 applied project at Bowling Green State University.
 
+**Live demo:** <https://linewatch-phi.vercel.app/>
+
 LineWatch models a hypothetical food-manufacturing conveyor line: product feed -> entry sensor -> inspection -> reject gate -> accepted output. Units that fail inspection accumulate in a reject bin; when the bin reaches capacity the conveyor stops, and after a configured clearing delay the bin is emptied, the cleared material is recorded as *refeed queued*, and the line resumes.
 
 > **SIMULATED DATA - NOT CONNECTED TO EQUIPMENT.**
 > Every number in this application is produced by a deterministic, seeded simulation. Nothing here has been validated on actual equipment.
 
 ![LineWatch dashboard](docs/evidence/screenshot-dashboard-full.png)
+
+## Final Applied Artifact and Evaluation (TECH 4800 Assignment 1)
+
+This repository, together with the live deployment at <https://linewatch-phi.vercel.app/>, is the completed applied artifact. The full submission explanation is in [docs/ARTIFACT.md](docs/ARTIFACT.md); supporting evaluation evidence is in [docs/EVALUATION.md](docs/EVALUATION.md) and [docs/evidence/](docs/evidence/). In brief:
+
+- **What was created.** A web-based prototype: an interactive reject-tracking and OEE dashboard driven by a deterministic simulation of a hypothetical food-manufacturing conveyor line, with playback controls, a live process schematic, charts, a filterable event log with CSV export, and scenario comparison.
+- **How it addresses the problem.** Quality rejects cause two compounding losses - the rejected product itself and the downtime created when reject handling saturates. LineWatch makes those dynamics visible and quantifiable without access to production equipment: it shows how a higher reject rate degrades quality *and* availability through bin-full stoppages, and how handling improvements recover OEE without changing the defect rate.
+- **How it was evaluated and whether success criteria were met.** Three pre-registered criteria, all met: (1) KPI accuracy - 10/10 hand-calculated fixture datasets pass within 0.005 percentage points; (2) event logging - 25/25 hand-authored records match exactly; (3) scenario comparison and usability - all presets executed and exported (baseline OEE 85.00%, high rejection 55.33%, improved handling 72.00%), with scripted browser checks for controls, keyboard access, responsive layout, and WCAG AA contrast (zero failures across 960 text elements). The full suite is 75/75 passing tests plus clean type check, lint, and production build.
+- **Limitations and recommended improvements.** All data is simulated with assumed parameters (no hardware validation); refeed material is tracked but never re-processed; results are single-seed illustrations, not statistics. Recommended next steps: a refeed-processing mode, multi-seed batch runs with summary statistics, and validation of parameters against an actual line before decision use.
 
 ## Features
 
@@ -22,7 +33,7 @@ LineWatch models a hypothetical food-manufacturing conveyor line: product feed -
 
 ## Quick start
 
-Requires Node.js 20 or newer and npm.
+Try the hosted build at <https://linewatch-phi.vercel.app/> (no install needed), or run locally with Node.js 20 or newer and npm.
 
 ```sh
 git clone https://github.com/Inpuzah/linewatch
